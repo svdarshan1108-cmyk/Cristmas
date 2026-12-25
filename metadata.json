@@ -1,0 +1,6 @@
+{
+  "name": "Yuletide",
+  "description": "Create and share personalized animated Christmas greeting cards addressed to each of your friends by name.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
